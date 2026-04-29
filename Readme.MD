@@ -22,4 +22,3 @@ Phase 2:
 * 1.0 - Created VPC, EFS, EKS, StorageClass and setup ArgoCD - resources located [here](https://github.com/devqx/commit-terraform)
 * 2.0 - Created Helm Charts for the simple apps, helm charts located [here](https://github.com/devqx/commit-helm-charts)
 * 3.0 - Created Reader App and dockerized it, resources located [here](https://github.com/devqx/commit-log-reader)
-* 4.0 - Login to [ArgoCD](https://argocd.prod-commit-eks.com/) with password: 23nQ8EhbJDTdF7tW, username: admin to view apps
